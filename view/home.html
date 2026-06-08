@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="/src/output.css" />
+  </head>
+  <body class="min-h-screen bg-dark-soft">
+<nav class="bg-white shadow-md px-6 py-4 flex items-center justify-between fixed w-full z-50 top-0 left-0 border-b border-slate-200">
+
+  <!-- Logo -->
+  <div class="flex items-center gap-2">
+    <img src="/asset/image.png" alt="Logo" class="w-10">
+    <h1 class="text-2xl font-bold text-slate-700">I-Sell</h1>
+  </div>
+
+  <!-- Search Bar -->
+  <div class="flex-1 max-w-xl mx-10">
+    <div class="relative">
+      <input
+        type="text"
+        placeholder="Cari produk..."
+        class="w-full border border-gray-300 rounded-full px-5 py-2 focus:outline-none focus:ring-2 focus:ring-slate-500"
+      >
+      <button class="absolute right-2 top-1/2 -translate-y-1/2 bg-slate-600 text-white px-4 py-1 rounded-full hover:bg-slate-700">
+        Cari
+      </button>
+    </div>
+  </div>
+
+  <!-- Menu -->
+  <div class="flex items-center gap-6">
+    
+    <!-- Home -->
+    <a href="home.html" class="flex items-center gap-2 hover:text-slate-600">
+      <i class="fa-solid fa-house text-xl"></i>
+      <span>Home</span>
+    </a>
+
+    <!-- Cart -->
+    <a href="keranjang.html" class="relative flex items-center gap-2 hover:text-slate-600">
+      <i class="fa-solid fa-cart-shopping text-xl"></i>
+      <span>Keranjang</span>
+    </a>
+
+    <a href="/index.html" class="flex items-center gap-2 hover:text-slate-600">
+      <i class="fa-solid fa-house text-xl"></i>
+      <span>Logout</span>
+    </a>
+  </div>
+
+</nav>
+
+<section class="py-4 bg-white w-70 h-15 rounded-lg shadow-md mx-auto mt-28">
+  <h1
+    id="nama"
+    class="text-lg font-semibold text-slate-900 text-center"
+    >
+    Selamat datang di I-Sell
+  </h1>
+</section>
+
+    <!-- hero section -->
+    <div id="default-carousel" class="relative w-full px-8" data-carousel="slide">
+      <!-- Carousel wrapper -->
+      <div class="relative h-64 overflow-hidden md:h-50 lg:h-[500px] mt-13 rounded-lg">
+        <!-- Item 1 -->
+        <div class="duration-700 ease-in-out" data-carousel-item>
+          <img
+            src="/asset/ip.png"
+            class="w-full h-full object-cover object-center"
+            alt="Product"
+          />
+        </div>
+        <!-- Item 2 -->
+        <div class="hidden duration-700 ease-in-out" data-carousel-item>
+          <img
+            src="/asset/ipad.png"
+            class="w-full h-full object-cover object-center"
+            alt="Product"
+          />
+        </div>
+        <!-- Item 3 -->
+        <div class="hidden duration-700 ease-in-out" data-carousel-item>
+          <img
+            src="/asset/ip2.png"
+            class="w-full h-full object-cover object-center"
+            alt="Product"
+          />
+        </div>
+        <!-- Item 4 -->
+        <div class="hidden duration-700 ease-in-out" data-carousel-item>
+          <img
+            src="/asset/macbook.png"
+            class="w-full h-full object-cover object-center"
+            alt="Product"
+          />
+        </div>
+      </div>
+      <!-- Slider indicators -->
+      <div
+        class="absolute z-30 flex -translate-x-1/2 bottom-5 left-1/2 space-x-3 rtl:space-x-reverse"
+      >
+        <button
+          type="button"
+          class="w-3 h-3 rounded-base"
+          aria-current="true"
+          aria-label="Slide 1"
+          data-carousel-slide-to="0"
+        ></button>
+        <button
+          type="button"
+          class="w-3 h-3 rounded-base"
+          aria-current="false"
+          aria-label="Slide 2"
+          data-carousel-slide-to="1"
+        ></button>
+        <button
+          type="button"
+          class="w-3 h-3 rounded-base"
+          aria-current="false"
+          aria-label="Slide 3"
+          data-carousel-slide-to="2"
+        ></button>
+        <button
+          type="button"
+          class="w-3 h-3 rounded-base"
+          aria-current="false"
+          aria-label="Slide 4"
+          data-carousel-slide-to="3"
+        ></button>
+      </div>
+      <!-- Slider controls -->
+      <button
+        type="button"
+        class="absolute top-0 start-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none"
+        data-carousel-prev
+      >
+        <span
+          class="inline-flex items-center justify-center w-10 h-10 rounded-base bg-white/30 dark:bg-gray-800/30 group-hover:bg-white/50 dark:group-hover:bg-gray-800/60 group-focus:ring-4 group-focus:ring-white dark:group-focus:ring-gray-800/70 group-focus:outline-none"
+        >
+          <svg
+            class="w-5 h-5 text-white rtl:rotate-180"
+            aria-hidden="true"
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            fill="none"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="m15 19-7-7 7-7"
+            />
+          </svg>
+          <span class="sr-only">Previous</span>
+        </span>
+      </button>
+      <button
+        type="button"
+        class="absolute top-0 end-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none"
+        data-carousel-next
+      >
+        <span
+          class="inline-flex items-center justify-center w-10 h-10 rounded-base bg-white/30 dark:bg-gray-800/30 group-hover:bg-white/50 dark:group-hover:bg-gray-800/60 group-focus:ring-4 group-focus:ring-white dark:group-focus:ring-gray-800/70 group-focus:outline-none"
+        >
+          <svg
+            class="w-5 h-5 text-white rtl:rotate-180"
+            aria-hidden="true"
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            fill="none"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="m9 5 7 7-7 7"
+            />
+          </svg>
+          <span class="sr-only">Next</span>
+        </span>
+      </button>
+    </div>
+
+    <section class="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8 mt-5">
+      <div
+        id="container"
+        class="grid gap-6 grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4"
+      ></div>
+    </section>
+
+    <footer class="bg-gray-900 text-white mt-10">
+  <div class="max-w-7xl mx-auto px-6 py-10">
+    <div class="grid md:grid-cols-3 gap-8">
+      
+      <!-- Logo & Deskripsi -->
+      <div>
+        <h2 class="text-2xl font-bold text-slate-700">I-Sell</h2>
+        <p class="text-gray-400 mt-3">
+          Marketplace terpercaya untuk membeli dan menjual berbagai produk
+          dengan mudah, cepat, dan aman.
+        </p>
+      </div>
+
+      <!-- Navigasi -->
+      <div>
+        <h3 class="text-lg font-semibold mb-3">Menu</h3>
+        <ul class="space-y-2 text-gray-400">
+          <li><a href="index.html" class="hover:text-white">Home</a></li>
+          <li><a href="/view/keranjang.html" class="hover:text-white">Keranjang</a></li>
+          <li><a href="/view/login.html" class="hover:text-white">Login</a></li>
+        </ul>
+      </div>
+
+      <!-- Kontak -->
+      <div>
+        <h3 class="text-lg font-semibold mb-3">Kontak</h3>
+        <ul class="space-y-2 text-gray-400">
+          <li>Email: support@isell.com</li>
+          <li>Telepon: +62 812-3456-7890</li>
+          <li>Alamat: Depok, Indonesia</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Garis -->
+    <div class="border-t border-gray-700 mt-8 pt-6 text-center text-gray-500">
+      <p>&copy; 2026 I-Sell. By Icam.</p>
+    </div>
+  </div>
+</footer>
+
+    <script src="/script/nama.js"></script>
+    <script src="/script/landingPg.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.2/dist/flowbite.min.js"></script>
+  </body>
+</html>

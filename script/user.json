@@ -1,0 +1,25 @@
+[
+  {
+    "email": "admin@example.com",
+    "nama": "dedi",
+    "password": "admin123"
+  },
+
+  {
+    "email": "superadmin@example.com",
+    "nama": "irwan",
+    "password": "irwan123"
+  },
+
+  {
+    "email": "siswa@example.com",
+    "nama": "joko",
+    "password": "BijiKuda123"
+  },
+
+  {
+    "email": "siswa2@example.com",
+    "nama": "siti",
+    "password": "Siti123"
+  }
+]

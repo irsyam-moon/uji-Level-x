@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login - Project Market</title>
+    <link rel="stylesheet" href="/src/output.css" />
+  </head>
+  <body class="min-h-screen bg-slate-700 flex items-center justify-center px-4" style="background-image: url('/asset/bgLogin.png'); background-size: cover;">
+    <main
+      class="w-full max-w-md bg-white shadow-xl rounded-3xl border border-slate-200 p-8"
+    >
+      <div class="text-center mb-8">
+        <h1 class="text-3xl font-semibold text-slate-900">
+          Masuk ke I-Sell
+        </h1>
+        
+      </div>
+
+      <form id="loginForm" onsubmit="Login(event)" class="space-y-6">
+        <div>
+          <label for="email" class="block text-sm font-medium text-slate-700"
+            >Email</label
+          >
+          <input
+            id="email"
+            name="email"
+            type="email"
+            required
+            placeholder="name@example.com"
+            class="mt-2 w-full rounded-2xl border border-slate-300 bg-slate-50 px-4 py-3 text-slate-900 outline-none transition focus:border-blue-500 focus:ring-2 focus:ring-blue-200"
+          />
+        </div>
+        <div>
+          <label for="password" class="block text-sm font-medium text-slate-700"
+            >Password</label
+          >
+          <input
+            id="password"
+            name="password"
+            type="password"
+            required
+            placeholder="Masukkan password"
+            class="mt-2 w-full rounded-2xl border border-slate-300 bg-slate-50 px-4 py-3 text-slate-900 outline-none transition focus:border-blue-500 focus:ring-2 focus:ring-blue-200"
+          />
+        </div>
+        <button 
+          type="submit"
+          class="w-full rounded-2xl bg-blue-600 px-4 py-3 text-white font-semibold transition hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2"
+        >
+          Masuk
+        </button>
+      </form>
+
+      <p class="mt-6 text-center text-sm text-slate-500">
+        Belum punya akun? Hubungi admin untuk mendaftar.
+      </p>
+    </main>
+
+    <script src="../script/login.js"></script>
+  </body>
+</html>

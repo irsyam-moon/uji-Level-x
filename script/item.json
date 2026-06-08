@@ -1,0 +1,121 @@
+[
+ {
+    "id": 1,
+    "name": "iPhone 17 Pro",
+    "description": "iPhone 17 Pro adalah smartphone terbaru dari Apple dengan performa yang luar biasa dan desain yang elegan.",
+    "price": "34249000",
+    "image": "https://www.apple.com/v/iphone/home/cj/images/overview/select/iphone_17pro__t1j902iw6kya_large_2x.jpg",
+    "category": "iPhone",
+    "rating": "4.9"
+  },
+
+ {
+    "id": 2,
+    "name": "iPhone Air",
+    "description": "iPhone Air adalah iPhone paling tipis yang pernah ada Dengan kekuatan pro di dalamnya",
+    "price": "16399000",
+    "image": "https://www.apple.com/v/iphone/home/cj/images/overview/select/iphone_air__b5qmgl05ojyq_large_2x.jpg",
+    "category": "iPhone",
+    "rating": "4.9"
+  },
+
+ {
+    "id": 3,
+    "name": "iPhone 17",
+    "description": "iPhone 17 adalah smartphone terbaru dari Apple dengan performa yang luar biasa dan desain yang elegan.",
+    "price": "17999000",
+    "image": "https://www.apple.com/id/iphone/home/images/overview/select/iphone_17__fb1277oq3eaa_large_2x.jpg",
+    "category": "iPhone",
+    "rating": "4.9"
+  },
+
+ {
+    "id": 4,
+    "name": "iPhone 17e",
+    "description": "iPhone 17e adalah smartphone terbaru dari Apple dengan performa yang luar biasa dan desain yang elegan.",
+    "price": "13499000",
+    "image": "https://www.apple.com/id/iphone/home/images/overview/select/iphone_17e__cq5ygzct314y_large_2x.jpg",
+    "category": "iPhone",
+    "rating": "4.9"
+  },
+
+ {
+    "id": 5,
+    "name": "iPhone 16",
+    "description": "iPhone 16 adalah smartphone terbaru dari Apple dengan performa yang luar biasa dan desain yang elegan.",
+    "price": "15499000",
+    "image": "https://www.apple.com/id/iphone/home/images/overview/select/iphone_16__b6tkv86m2gc2_large_2x.jpg",
+    "category": "iPhone",
+    "rating": "4.9"
+  },
+
+  {
+    "id": 6,
+    "name": "iPad Pro",
+    "description": "iPad Pro adalah tablet terbaru dari Apple dengan performa yang luar biasa dan desain yang elegan.",
+    "price": "16999000",
+    "image": "https://www.apple.com/assets-www/en_WW/ipad/03_product_tile/large/ipad_pro_30558c612_2x.png",
+    "category": "iPad",
+    "rating": "4.9"
+  },
+
+  {
+    "id": 7,
+    "name": "iPad Air",
+    "description": "iPad Air adalah tablet terbaru dari Apple dengan performa yang luar biasa dan desain yang elegan.",
+    "price": "10999000",
+    "image": "https://www.apple.com/assets-www/en_WW/ipad/03_product_tile/large/ipad_air_ca918354e_2x.png",
+    "category": "iPad",
+    "rating": "4.9"
+  },
+
+  {
+    "id": 8,
+    "name": "iPad",
+    "description": "iPad adalah tablet terbaru dari Apple dengan performa yang luar biasa dan desain yang elegan.",
+    "price": "7999000",
+    "image": "https://www.apple.com/assets-www/en_WW/ipad/03_product_tile/large/ipad_7fc90e139_2x.png",
+    "category": "iPad",
+    "rating": "4.9"
+  },
+
+ {
+    "id": 9,
+    "name": "iPad mini",
+    "description": "iPad mini adalah tablet terbaru dari Apple dengan performa yang luar biasa dan desain yang elegan.",
+    "price": "7999000",
+    "image": "https://www.apple.com/assets-www/en_WW/ipad/03_product_tile/large/ipad_mini_826e3c489_2x.png",
+    "category": "iPad",
+    "rating": "4.9"
+  },
+
+  {
+    "id": 10,
+    "name": "MacBook Neo",
+    "description": "MacBook Neo adalah laptop terbaru dari Apple dengan performa yang luar biasa dan desain yang elegan.",
+    "price": "9999000",
+    "image": "https://www.apple.com/assets-www/en_WW/mac/04_product_tile/large/mbn_0cd16ed14_2x.jpg",
+    "category": "MacBook",
+    "rating": "4.9"
+  },
+
+  {
+    "id": 11,
+    "name": "MacBook Air 13",
+    "description": "MacBook Air 13 adalah laptop terbaru dari Apple dengan performa yang luar biasa dan desain yang elegan.",
+    "price": "1300000",
+    "image": "https://www.apple.com/assets-www/en_WW/mac/04_product_tile/large/mba_13_15_286f55670_2x.jpg",
+    "category": "MacBook",
+    "rating": "4.9"
+  },
+
+  {
+    "id": 12,
+    "name": "MacBook Pro 14",
+    "description": "MacBook Pro 14 adalah laptop terbaru dari Apple dengan performa yang luar biasa dan desain yang elegan.",
+    "price": "1500000",
+    "image": "https://www.apple.com/assets-www/en_WW/mac/04_product_tile/large/mbp_14_16_028335cc2_2x.jpg",
+    "category": "MacBook",
+    "rating": "4.9"
+  }
+]

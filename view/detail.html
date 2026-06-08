@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/src/output.css" />
+    <title>Detail Produk | Project Market</title>
+  </head>
+  <body class="min-h-screen bg-dark-soft text-slate-900">
+    <nav class="bg-white shadow-md px-6 py-4 flex items-center justify-between fixed w-full z-50 top-0 left-0 border-b border-slate-200">
+      <!-- Logo -->
+      <div class="flex items-center gap-2">
+        <img src="/asset/image.png" alt="Logo" class="w-10" />
+        <h1 class="text-2xl font-bold text-slate-700">I-Sell</h1>
+      </div>
+
+      <!-- Search Bar -->
+      <div class="flex-1 max-w-xl mx-10">
+        <div class="relative">
+          <input
+            type="text"
+            placeholder="Cari produk..."
+            class="w-full border border-gray-300 rounded-full px-5 py-2 focus:outline-none focus:ring-2 focus:ring-slate-500"
+          />
+          <button
+            class="absolute right-2 top-1/2 -translate-y-1/2 bg-slate-600 text-white px-4 py-1 rounded-full hover:bg-slate-700"
+          >
+            Cari
+          </button>
+        </div>
+      </div>
+
+      <!-- Menu -->
+      <div class="flex items-center gap-6">
+        <!-- Home -->
+        <a
+          href="/index.html"
+          class="flex items-center gap-2 hover:text-slate-600"
+        >
+          <i class="fa-solid fa-house text-xl"></i>
+          <span>Home</span>
+        </a>
+
+        <!-- Cart -->
+        <a
+          href="/view/login.html"
+          class="relative flex items-center gap-2 hover:text-slate-600"
+        >
+          <i class="fa-solid fa-cart-shopping text-xl"></i>
+          <span>Login</span>
+        </a>
+      </div>
+    </nav>
+
+    <main class="pt-28 pb-12">
+      <div id="detail" class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8"></div>
+    </main>
+
+    <h2 class="text-2xl text-center text-white font-bold mt-10 mb-4">
+      Produk Rekomendasi
+    </h2>
+    </div>
+    <div
+      id="rekomendasi"
+      class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-10 px-4 sm:px-6 lg:px-8">
+    </div>
+
+    <footer class="bg-gray-900 text-white mt-10">
+  <div class="max-w-7xl mx-auto px-6 py-10">
+    <div class="grid md:grid-cols-3 gap-8">
+      
+      <!-- Logo & Deskripsi -->
+      <div>
+        <h2 class="text-2xl font-bold text-slate-700">I-Sell</h2>
+        <p class="text-gray-400 mt-3">
+          Marketplace terpercaya untuk membeli dan menjual berbagai produk
+          dengan mudah, cepat, dan aman.
+        </p>
+      </div>
+
+      <!-- Navigasi -->
+      <div>
+        <h3 class="text-lg font-semibold mb-3">Menu</h3>
+        <ul class="space-y-2 text-gray-400">
+          <li><a href="index.html" class="hover:text-white">Home</a></li>
+          <li><a href="/view/keranjang.html" class="hover:text-white">Keranjang</a></li>
+          <li><a href="/view/login.html" class="hover:text-white">Login</a></li>
+        </ul>
+      </div>
+
+      <!-- Kontak -->
+      <div>
+        <h3 class="text-lg font-semibold mb-3">Kontak</h3>
+        <ul class="space-y-2 text-gray-400">
+          <li>Email   : support@isell.com</li>
+          <li>Telepon : +62 812-3456-7890</li>
+          <li>Alamat  : Depok, Indonesia</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Garis -->
+    <div class="border-t border-gray-700 mt-8 pt-6 text-center text-gray-500">
+      <p>&copy; 2026 I-Sell. By Icam.</p>
+    </div>
+  </div>
+</footer>
+
+    <script src="/script/detail2.js"></script>
+  </body>
+</html>
